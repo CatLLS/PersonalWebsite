@@ -1,0 +1,252 @@
+:root {
+    --bg-color: #050005;
+    /* Very dark purple/black */
+    --neon-pink: #ff6ac1;
+    --neon-pink-glow: #ff00ff;
+    --text-color: #ffffff;
+    --nav-bg: rgba(0, 0, 0, 0.8);
+    --font-pixel: 'Press Start 2P', cursive;
+    --font-mono: 'Share Tech Mono', monospace;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-pixel);
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#starfield {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent);
+    border-bottom: 2px solid var(--neon-pink);
+    box-shadow: 0 5px 15px rgba(255, 106, 193, 0.5);
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-icon {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    transition: transform 0.2s;
+    padding: 2px;
+}
+
+.nav-icon:hover {
+    transform: scale(1.1);
+}
+
+.nav-title-img {
+    height: 48px;
+    object-fit: contain;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    transition: color 0.2s, text-shadow 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--neon-pink);
+    text-shadow: 0 0 8px var(--neon-pink-glow);
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 4rem 2rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-logo-container {
+    width: 100%;
+    max-width: 800px;
+    padding: 1rem;
+    border-radius: 4px;
+    /* Slight round for retro CRT feel */
+    background: rgba(20, 0, 20, 0.3);
+}
+
+.hero-logo {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 0 5px var(--neon-pink-glow));
+}
+
+/* Apps Section */
+.apps-section {
+    padding: 2rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 4rem;
+    justify-items: center;
+}
+
+.app-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    transition: transform 0.3s;
+    text-decoration: none;
+    /* Remove underline from link */
+}
+
+.app-card:hover {
+    transform: translateY(-5px);
+}
+
+.app-btn-img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    transition: box-shadow 0.3s;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+}
+
+.app-card:hover .app-btn-img {
+    background: rgba(255, 106, 193, 0.1);
+}
+
+.app-label {
+    font-family: var(--font-pixel);
+    font-size: 0.8rem;
+    text-align: center;
+    line-height: 1.4;
+    color: var(--text-color);
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0px #000;
+    max-width: 150px;
+}
+
+.apps-footer-text {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.apps-footer-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 10px var(--text-color);
+}
+
+.apps-footer-text p {
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Decorations */
+.decorations {
+    position: fixed;
+    /* changed to fixed to stay at bottom of viewport if content is short, or change to absolute if relative to body */
+    bottom: 0;
+    width: 100%;
+    height: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* We want the decorations to be at the bottom of the PAGE content mostly, or fixed? 
+The sketch shows them at the bottom. Fixed works better for a static screen feel. */
+
+.decor-img {
+    position: fixed;
+    bottom: 20px;
+    width: 200px;
+    /* Adjust size as needed */
+    height: auto;
+    opacity: 0.8;
+    filter: drop-shadow(0 0 10px rgba(255, 106, 193, 0.5));
+}
+
+.bottom-left {
+    left: 20px;
+    transform: rotate(-15deg);
+}
+
+.bottom-right {
+    right: 20px;
+    transform: rotate(15deg);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-section {
+        padding-top: 2rem;
+    }
+
+    .decor-img {
+        width: 120px;
+        bottom: 10px;
+    }
+
+    .app-card {
+        margin-bottom: 1rem;
+    }
+}
