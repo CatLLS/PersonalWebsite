@@ -12,194 +12,271 @@
 </head>
 <body>
 
+<!--
+  Layers are listed in Figma paint order (node 1:103, 1920 x 6947 frame):
+  later elements draw on top of earlier ones. Coordinates in css/styles.css
+  are frame coordinates taken straight from Figma.
+-->
 <div class="canvas-viewport">
 <div class="canvas">
 
-  <!-- 2079:168 decorative sticker girl -->
-  <div class="sticker-girl"><img src="assets/images/sticker-girl.png" alt=""></div>
+  <!-- ===================== LAPLACE.TRANSFORM (1:104) ===================== -->
+  <section class="group" id="laplace" aria-labelledby="laplace-title">
+    <div class="lp-bg"></div>
 
-  <!-- ===================== PROJECTS REGION (2079:7) ===================== -->
-  <div class="projects-region">
-
-    <!-- ---------- LAPLACE.TRANSFORM (2079:8 group) ---------- -->
-    <section class="laplace" aria-labelledby="laplace-title">
-      <div class="laplace-bg"></div>
-
-      <div class="laplace-poster">
-        <img src="assets/images/laplace-poster.png" alt="LAPLACE.TRANSFORM — Best Interactive Film poster">
-      </div>
-
-      <h2 id="laplace-title" class="laplace-title">LAPLACE.TRANSFORM</h2>
-      <p class="laplace-subtitle">✦ Best Interactive Film &middot; MIT Global AI Film Hack 2026 ✦</p>
-
-      <div class="laplace-panel">
-        <div class="laplace-paragraph">
-          <p class="laplace-lead">The Laplace transform takes an impossible equation and shifts it somewhere it can finally be solved.</p>
-          <p class="laplace-italic">LAPLACE.TRANSFORM asks what happens when you apply<br>that same operation to a human memory.</p>
-        </div>
-
-        <div class="laplace-body">
-          <p>In the interactive experience, the protagonist attempts to "solve" her trauma through algebra, turning a scream into a coordinate.<br><br>
-          The Laplace Transform represents the first opening of eyes—a radical change in perspective that reveals the patterns hidden within chaos. Yet, the story warns that life cannot be perfected by a transfer function.</p>
-        </div>
-
-        <div class="tag-row laplace-tags">
-          <span class="tag-chip tag-chip--pink">Interactive narrative</span>
-          <span class="tag-chip tag-chip--pink">AI story systems</span>
-          <span class="tag-chip tag-chip--pink">Generative visuals</span>
-        </div>
-
-        <a class="btn btn--fill-pink" href="https://laplacetransform.vercel.app/" target="_blank" rel="noopener">
-          <span aria-hidden="true">▶</span> READ MORE
-        </a>
-      </div>
-
-      <p class="laplace-caption">opens the interactive film &middot; best with sound ♫</p>
-
-      <a class="btn btn--fill-pink laplace-enter" href="https://laplacetransform.vercel.app/" target="_blank" rel="noopener">
-        <span aria-hidden="true">▶</span> ENTER LAPLACE.TRANSFORM
-      </a>
-    </section>
-
-    <div class="hill-road-bg"><img src="assets/images/hill-projector-road.png" alt=""></div>
-    <div class="deco-star deco-star--laplace"><img src="assets/images/star.png" alt=""></div>
-    <div class="deco-cloud deco-cloud--laplace"><img src="assets/images/cloud.png" alt=""></div>
-
-    <!-- ---------- NILLY'S CAR ADVENTURE ---------- -->
-    <section class="nilly" aria-labelledby="nilly-title">
-      <div class="nilly-panel"><img src="assets/images/nilly-panel.png" alt="Nilly's Car Adventure game screenshot"></div>
-
-      <a class="btn btn--outline-cyan nilly-play" href="https://catlls.itch.io/tangled-wires-3-nillys-car-adventure" target="_blank" rel="noopener">
-        <span aria-hidden="true">▸</span> PLAY THE GAME
-      </a>
-
-      <div class="nilly-text">
-        <p class="nilly-meta">2025 | Cars, space, y2k and <span class="hl">Cryptography</span></p>
-        <p class="nilly-body">Steer a car down a busy highway, dodge traffic, survive. With retro vibes and a custom encryption puzzle that rearranges itself everytime you play it. My first time implementing translations/multiple languages in a game.</p>
-        <div class="nilly-tag nilly-tag--godot">Godot</div>
-        <div class="nilly-tag nilly-tag--gdscript">GDScript</div>
-        <div class="nilly-tag nilly-tag--camera">Camera systems</div>
-        <p class="nilly-tagline">A little car, an endless road, and one big idea about cameras and <span class="hl">secret codes</span>!</p>
-      </div>
-
-      <p class="morse-code">-.-- . ... --..-- / .. .----. -- / .- -. / .- .-. --. / -. . .-. -.. -.-.--</p>
-      <h2 id="nilly-title" class="nilly-title">NILLY'S CAR ADVENTURE</h2>
-    </section>
-
-    <div class="deco-cloud deco-cloud--big"><img src="assets/images/cloud.png" alt=""></div>
-
-    <div class="best-film-tag">
-      <span class="best-film-tag__star">✦</span>
-      <span class="best-film-tag__title">BEST INTERACTIVE FILM</span>
-      <span class="best-film-tag__sub">MIT Global AI Film Hack — 2026</span>
+    <div class="lp-poster">
+      <img src="assets/images/laplace-poster.png" alt="LAPLACE.TRANSFORM — Best Interactive Film, Global AI Film Hack 2026">
     </div>
 
-    <div class="deco-cloud deco-cloud--small-tl"><img src="assets/images/cloud-1.png" alt=""></div>
-  </div>
+    <h2 id="laplace-title" class="txt lp-title"><span>LAPLACE.TRANSFORM</span></h2>
+    <p class="txt lp-subtitle"><span>✦ Best Interactive Film ·  MIT Global AI Film Hack 2026 ✦</span></p>
 
-  <div class="floating-car"><img src="assets/images/floating-car.png" alt=""></div>
-  <div class="water"><img src="assets/images/water.png" alt=""></div>
-  <div class="deco-bubbles deco-bubbles--1"><img src="assets/images/bubbles.png" alt=""></div>
-  <div class="stars-bottom"><img src="assets/images/stars-bottom.png" alt=""></div>
+    <div class="lp-panel">
+      <div class="lp-para">
+        <p class="lp-lead">The Laplace transform takes an impossible equation and shifts it somewhere it can finally be solved.</p>
+        <p class="lp-italic">LAPLACE.TRANSFORM asks what happens when you apply<br>that same operation to a human memory.</p>
+      </div>
+      <div class="lp-body">
+        <p>In the interactive experience, the protagonist attempts to "solve" her trauma through algebra, turning a scream into a coordinate.</p>
+        <p><br>The Laplace Transform represents the first opening of eyes—a radical change in perspective that reveals the patterns hidden within chaos. Yet, the story warns that life cannot be perfected by a transfer function.</p>
+      </div>
+      <div class="lp-tags">
+        <span class="chip chip--pink lp-tag-1">Interactive narrative</span>
+        <span class="chip chip--pink lp-tag-2">AI story systems</span>
+        <span class="chip chip--pink lp-tag-3">Generative visuals</span>
+      </div>
+      <a class="btn btn--gradient lp-readmore" href="https://laplacetransform.vercel.app/" target="_blank" rel="noopener">
+        <span aria-hidden="true">▶</span><span>READ MORE</span>
+      </a>
+    </div>
 
-  <!-- ---------- CONTACT CTA (2079:79) ---------- -->
+    <p class="lp-caption">opens the interactive film · best with sound ♫</p>
+
+    <div class="lp-enter-wrap">
+      <a class="btn btn--gradient lp-enter" href="https://laplacetransform.vercel.app/" target="_blank" rel="noopener">
+        <span aria-hidden="true">▶</span><span>ENTER LAPLACE.TRANSFORM</span>
+      </a>
+    </div>
+
+    <div class="img planet"><img src="assets/images/planet-with-projector.png" alt=""></div>
+    <div class="img lp-star"><img src="assets/images/star.png" alt=""></div>
+    <div class="crop drift lp-cloud"><img src="assets/images/cloud.png" alt=""></div>
+    <div class="crop drift lp-cloud-big"><img src="assets/images/cloud.png" alt=""></div>
+
+    <div class="best-film-wrap">
+      <div class="best-film">
+        <span class="txt best-film__star" aria-hidden="true"><span>✦</span></span>
+        <span class="txt best-film__title"><span>BEST INTERACTIVE FILM</span></span>
+        <span class="txt best-film__sub"><span>MIT Global AI Film Hack — 2026</span></span>
+      </div>
+    </div>
+
+    <div class="img drift lp-cloud-small"><img src="assets/images/cloud-1.png" alt=""></div>
+  </section>
+
+  <!-- ===================== ROAD (1:144) ===================== -->
+  <div class="road"><img src="assets/images/road.svg" alt=""></div>
+
+  <!-- ===================== RESTORIUM EMPORIUM (1:153) ===================== -->
+  <section class="group" id="restorium" aria-labelledby="restorium-title">
+    <div class="re-panel">
+      <p class="txt re-meta"><span>2026 | MOBILE · COZY RESTORATION · [ENGINE]</span></p>
+      <h2 id="restorium-title" class="txt re-title"><span>RESTORIUM EMPORIUM</span></h2>
+      <p class="txt re-tagline"><span>✦ Welcome to the workshop — this is where the magic happens</span><span>✦</span></p>
+      <div class="txt re-body">
+        <p>A free-to-play mobile game I’m building solo in Unity. </p>
+        <p>✦ In-game economy: soft currency, cosmetic shop, coin packs </p>
+        <p>✦ RevenueCat in-app purchases · RevenueCat Shipaton 2026 (student track) ✦ Data-driven levels with ScriptableObjects</p>
+      </div>
+      <div class="re-phone-wrap">
+        <div class="re-phone">
+          <div class="crop re-phone__screen"><img src="assets/images/restoration-screen.png" alt="Restorium Emporium restoration screen"></div>
+        </div>
+      </div>
+      <a class="re-step" href="https://github.com/CatLLS/RestoriumEmporium" target="_blank" rel="noopener" aria-label="Step inside Restorium Emporium">
+        <span class="txt re-step__label"><span>▶ STEP INSIDE</span></span>
+      </a>
+      <p class="txt re-caption"><span>opens the game · iOS / Android</span></p>
+    </div>
+
+    <div class="re-girl-wrap">
+      <div class="crop re-girl"><img src="assets/images/restorium-girl.png" alt=""></div>
+    </div>
+    <div class="crop re-sign"><img src="assets/images/lethe-falls-sign.png" alt="Lethe Falls level poster"></div>
+    <div class="img twinkle re-star"><img src="assets/images/star-1.png" alt=""></div>
+  </section>
+
+  <div class="crop drift road-cloud"><img src="assets/images/cloud.png" alt=""></div>
+
+  <div class="crop water"><img src="assets/images/water.png" alt=""></div>
+
+  <!-- ===================== BOTTOM: CONTACT + FOOTER (1:171) ===================== -->
+  <div class="crop sticker-girl"><img src="assets/images/sticker-girl.png" alt=""></div>
+  <div class="img stars-bottom"><img src="assets/images/stars-bottom.png" alt=""></div>
+
   <section class="lets-build" aria-labelledby="lets-build-title">
-    <p class="lets-build-eyebrow">◖◗ OPEN A CHANNEL ⊹ ࣪ ˖</p>
-    <h2 id="lets-build-title" class="lets-build-heading">LET'S BUILD<br>SOMETHING<span class="accent"> DIFFERENT_</span></h2>
-    <p class="lets-build-blurb">Collaborations, internships, games that shouldn't exist — if it lives between code and art, I want to hear about it. <span class="lets-build-emoji">(ﾉ◕ヮ◕)ﾉ</span></p>
-    <div class="lets-build-links">
-      <a class="btn btn--fill-pink" href="mailto:catlls622@gmail.com">✉ EMAIL ME</a>
-      <a class="btn btn--outline-soft" href="https://github.com/CatLLS" target="_blank" rel="noopener">⌥ GITHUB</a>
-      <a class="btn btn--outline-soft" href="https://www.linkedin.com/in/catarina-silva-e-meirelles-44b93334b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener">⌖ LINKEDIN</a>
-      <a class="btn btn--outline-soft" href="https://catlls.itch.io/" target="_blank" rel="noopener">▸ ITCH.IO</a>
+    <div class="lets-build__row"><p class="lets-build__eyebrow">◖◗ OPEN A CHANNEL ⊹ ࣪ ˖</p></div>
+    <div class="lets-build__row lets-build__heading-row">
+      <h2 id="lets-build-title" class="lets-build__heading">LET'S BUILD<br>SOMETHING<span class="accent"> DIFFERENT_</span></h2>
+    </div>
+    <div class="lets-build__blurb-row">
+      <p class="lets-build__blurb">Collaborations, internships, games that shouldn't exist — if it<br>lives between code and art, I want to hear about it. <span class="accent">(ﾉ◕ヮ◕)ﾉ</span></p>
+    </div>
+    <div class="lets-build__links">
+      <a class="btn btn--gradient lb-email" href="mailto:catlls622@gmail.com">✉ EMAIL ME</a>
+      <a class="btn btn--soft" href="https://github.com/CatLLS" target="_blank" rel="noopener">⌥ GITHUB</a>
+      <a class="btn btn--soft" href="https://www.linkedin.com/in/catarina-silva-e-meirelles-44b93334b?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener">⌖ LINKEDIN</a>
+      <a class="btn btn--soft" href="https://catlls.itch.io/" target="_blank" rel="noopener">▸ ITCH.IO</a>
     </div>
   </section>
 
-  <!-- ---------- FOOTER (2079:95) ---------- -->
   <footer class="site-footer">
-    <p class="site-footer__glyphs">✦ ☆ ✦ ☆ ✦</p>
-    <p class="site-footer__archive">CAT✦MEIRELLES &middot; ARCHIVE v2.0 &middot; SÃO PAULO &middot; (´｡• ᵕ •｡`)</p>
-    <p class="site-footer__tagline">made between code and art — not by a template</p>
+    <div class="site-footer__row"><p class="site-footer__glyphs">✦ ☆ ✦ ☆ ✦</p></div>
+    <div class="site-footer__row site-footer__row--archive"><p class="site-footer__archive">CAT✦MEIRELLES · ARCHIVE v2.0 · SÃO PAULO · (´｡• ᵕ •｡`)</p></div>
+    <div class="site-footer__row"><p class="site-footer__tagline">made between code and art — not by a template</p></div>
   </footer>
 
-  <!-- ---------- RISING LEVEL ---------- -->
-  <div class="rising-panel">
-    <div class="rising-panel__inner">
-      <div class="rising-panel__screen">
-        <img src="assets/images/rising-level.png" alt="Rising Level game screenshot">
-      </div>
-      <div class="rising-panel__sticker"></div>
-      <p class="rising-panel__caption">Title screen — the rabbit who would save the world</p>
-    </div>
-  </div>
+  <div class="img bubbles bubbles--water"><img src="assets/images/bubbles.png" alt=""></div>
 
-  <h2 class="rising-title">RISING LEVEL</h2>
+  <div class="bg-pink"></div>
 
-  <div class="dr-bunny"><img src="assets/images/dr-bunny.png" alt=""></div>
+  <div class="img drift sign-cloud"><img src="assets/images/cloud-2.png" alt=""></div>
+  <div class="img drift planet-cloud"><img src="assets/images/cloud-3.png" alt=""></div>
 
-  <div class="deco-bubbles deco-bubbles--2"><img src="assets/images/bubbles.png" alt=""></div>
-  <div class="deco-bubbles deco-bubbles--3"><img src="assets/images/bubbles.png" alt=""></div>
+  <div class="img easter-egg"><img src="assets/images/funny-easter-egg.png" alt=""></div>
 
-  <div class="rising-desc">
-    <p class="rising-desc__meta">▚ 2023 &middot; WITH A FRIEND &middot; ฅ^•ﻌ•^ฅ</p>
-    <p class="rising-desc__tagline">An educational chemistry game about a rabbit trying to save the world.</p>
-    <p class="rising-desc__body">A chemistry platformer about a rabbit outrunning floods, acids and very judgmental frogs. I built it with a friend — he ran playtesting and sound, I wrote the code, drew, and animated every asset. It's where I learned to make enemies that shoot, health and weapon systems, a real final boss — and discovered, the hard way, that moving things per-frame instead of by delta time makes your game run terrifyingly fast on a computer faster than your own.</p>
-    <div class="tag-row rising-desc__tags">
-      <span class="tag-chip tag-chip--blue">Godot</span>
-      <span class="tag-chip tag-chip--blue">GDScript</span>
-      <span class="tag-chip tag-chip--blue">Hand-drawn assets</span>
-      <span class="tag-chip tag-chip--blue">Game design</span>
-    </div>
-  </div>
-
-  <a class="btn btn--outline-cyan-solid rising-play" href="https://catlls.itch.io/risinglevelwip" target="_blank" rel="noopener">
-    <span aria-hidden="true">▸</span> PLAY THE GAME
-  </a>
-
-  <div class="bg-pink-glow"></div>
-
-  <div class="deco-cloud-hero deco-cloud-hero--left"><img src="assets/images/cloud-2.png" alt=""></div>
-  <div class="deco-cloud-hero deco-cloud-hero--right"><img src="assets/images/cloud-3.png" alt=""></div>
-
-  <div class="funny-easter-egg"><img src="assets/images/funny-easter-egg.png" alt=""></div>
-
-  <!-- ---------- CRT TELEVISION ---------- -->
+  <!-- ===================== CRT TELEVISION (1:203) ===================== -->
   <div class="crt">
     <img class="crt__frame" src="assets/images/crt-television.png" alt="">
-    <div class="deco-star deco-star--crt"><img src="assets/images/star-1.png" alt=""></div>
+    <div class="img twinkle crt__star"><img src="assets/images/star-1.png" alt=""></div>
 
-    <div class="crt__tab crt__tab--active">CH 01 REEL</div>
-    <div class="crt__tab crt__tab--ch2">CH 02 LAPLACE</div>
-    <div class="crt__tab crt__tab--ch3">CH 03 NILLY'S</div>
+    <div class="crt__tab crt__tab--1"><span class="txt crt__tab-label"><span>CH 01 REEL</span></span></div>
+    <div class="crt__tab crt__tab--2"><span class="txt crt__tab-label"><span>CH 02 LAPLACE</span></span></div>
+    <div class="crt__tab crt__tab--3"><span class="txt crt__tab-label"><span>CH 03 NILLY’S</span></span></div>
 
     <div class="crt__screen">
-      <img src="assets/images/catarina-intro-frame.png" alt="Opening frame of Catarina's intro video">
+      <div class="crop crt__video"><img src="assets/images/catarina-intro-frame.png" alt="Opening frame of Catarina's intro video"></div>
+      <div class="crt__scan"></div>
+      <div class="crt__glare"></div>
+      <div class="crt__tint"></div>
       <span class="crt__rec-dot"></span>
-      <span class="crt__rec-label">CH 01 &middot; REEL</span>
-      <span class="crt__sound-chip">♪ CLICK FOR SOUND</span>
+      <span class="txt crt__rec-label"><span>CH 01 · REEL</span></span>
+      <span class="crt__sound"><span class="txt crt__sound-label"><span>♪ CLICK FOR SOUND</span></span></span>
+      <div class="crt__vignette"></div>
     </div>
 
-    <div class="crt__deco-11"><img src="assets/images/image-11.png" alt=""></div>
+    <div class="img crt__deco"><img src="assets/images/image-11.png" alt=""></div>
   </div>
 
-  <!-- ---------- HERO TEXT ---------- -->
-  <h1 class="hero__name">CATARINA<br><span class="hero__surname">SILVA e MEIRELLES</span></h1>
-  <p class="hero__role">✦ Computer Science ✦ Game Dev ✦ Creative Technology ✦</p>
-  <p class="hero__intro">I make things that look back at you — interactive film,<br>games, animations, 3D, 2D, anything to make your idea breathe.<br>Award winning at MIT's AI Film Hack;</p>
-  <a class="btn btn--fill-rose hero__watch" href="https://laplacetransform.vercel.app/" target="_blank" rel="noopener">▶ WATCH THE FILM</a>
-  <a class="btn btn--outline-rose hero__see" href="#laplace-title">SEE THE WORK ↓</a>
-  <div class="deco-star deco-star--hero"><img src="assets/images/star-1.png" alt=""></div>
+  <!-- ===================== HERO (1:221) ===================== -->
+  <h1 class="hero-name">
+    <span class="txt hero-name__first"><span>CATARINA</span></span>
+    <span class="txt hero-name__last"><span>SILVA e MEIRELLES</span></span>
+  </h1>
+  <p class="txt hero-role"><span>✦ Computer Science ✦ Game Dev ✦ Creative Technology ✦</span></p>
+  <div class="txt hero-intro">
+    <p>I make things that look back at you — interactive film,</p>
+    <p>games, animations, 3D, 2D, anything to make your idea breathe. </p>
+    <p>Award winning at MIT’s AI Film Hack;</p>
+  </div>
+  <a class="hero-watch" href="https://laplacetransform.vercel.app/" target="_blank" rel="noopener">
+    <span class="txt hero-watch__label"><span>▶ WATCH THE FILM</span></span>
+  </a>
+  <a class="hero-see" href="#laplace">
+    <span class="txt hero-see__label"><span>SEE THE WORK ↓</span></span>
+  </a>
+  <div class="img twinkle hero-star"><img src="assets/images/star-1.png" alt=""></div>
 
-  <div class="eye-3d"><img src="assets/images/3d-eye.png" alt=""></div>
+  <div class="eye-wrap">
+    <div class="img eye"><img src="assets/images/3d-eye.png" alt=""></div>
+  </div>
 
-  <!-- ---------- NAVBAR ---------- -->
+  <div class="crop drift hero-cloud-top"><img src="assets/images/cloud.png" alt=""></div>
+
+  <!-- ===================== RISING LEVEL (1:233) ===================== -->
+  <section class="group" id="rising-level" aria-labelledby="rising-title">
+    <div class="rl-box">
+      <div class="rl-box__meta-row"><p class="rl-box__meta" dir="auto">▚ 2023 · WITH A FRIEND · ฅ^•ﻌ•^ฅ</p></div>
+    </div>
+
+    <div class="rl-card">
+      <div class="rl-card__screen">
+        <div class="crop rl-card__shot"><img src="assets/images/rising-level.png" alt="Rising Level game title screen"></div>
+        <div class="rl-card__scan"></div>
+      </div>
+      <div class="rl-card__tape-wrap"><div class="rl-card__tape"></div></div>
+      <div class="rl-card__caption-row"><p class="rl-card__caption">Title screen — the rabbit who would save the world</p></div>
+    </div>
+
+    <h2 id="rising-title" class="txt rl-title"><span>RISING LEVEL</span></h2>
+
+    <div class="crop dr-bunny"><img src="assets/images/dr-bunny.png" alt=""></div>
+
+    <p class="rl-tagline">An educational chemistry game about a rabbit trying to save the world.</p>
+    <div class="rl-body">
+      <p>A chemistry platformer about a rabbit outrunning floods, acids and very judgmental frogs. I built it with a friend — he ran playtesting and sound, I wrote the code, drew, and animated every asset. It's where I learned to make enemies that shoot, health and weapon</p>
+      <p>systems, a real final boss — and discovered, the hard way, that</p>
+      <p>moving things per-frame instead of by delta time makes your game</p>
+      <p>run terrifyingly fast on a computer faster than your own.</p>
+    </div>
+    <div class="rl-tags">
+      <span class="chip chip--blue rl-tag-1">Godot</span>
+      <span class="chip chip--blue rl-tag-2">GDScript</span>
+      <span class="chip chip--blue rl-tag-3">Hand-drawn assets</span>
+      <span class="chip chip--blue rl-tag-4">Game design</span>
+    </div>
+    <a class="btn rl-play" href="https://catlls.itch.io/risinglevelwip" target="_blank" rel="noopener">▸ PLAY THE GAME</a>
+  </section>
+
+  <!-- ===================== NILLY'S CAR ADVENTURE (1:261) ===================== -->
+  <section class="group" id="nilly" aria-labelledby="nilly-title">
+    <div class="img nilly-panel"><img src="assets/images/nilly-panel.png" alt="Tangled Wires 3: Nilly's Car Adventure title screen"></div>
+
+    <a class="nilly-play" href="https://catlls.itch.io/tangled-wires-3-nillys-car-adventure" target="_blank" rel="noopener">
+      <span class="txt nilly-play__label"><span>▸ PLAY THE GAME</span></span>
+    </a>
+
+    <div class="nilly-text">
+      <p class="txt nilly-meta"><span>2025 | Cars, space, y2k and <span class="hl">Cryptography</span></span></p>
+      <p class="txt nilly-body"><span>Steer a car down a busy highway, dodge traffic, survive. With retro vibes and a custom encryption puzzle that rearranges itself everytime you play it.  My first time implementing translations/multiple languages in a game.</span></p>
+      <span class="nilly-tag nilly-tag--godot"><span class="txt nilly-tag__label"><span>Godot</span></span></span>
+      <span class="nilly-tag nilly-tag--gdscript"><span class="txt nilly-tag__label"><span>GDScript</span></span></span>
+      <span class="nilly-tag nilly-tag--camera"><span class="txt nilly-tag__label"><span>Camera systems</span></span></span>
+      <p class="txt nilly-tagline"><span>A little car, an endless road, and one big idea about cameras and <span class="hl">secret codes</span>!</span></p>
+    </div>
+
+    <h2 id="nilly-title" class="txt nilly-title"><span>NILLY’S CAR ADVENTURE</span></h2>
+  </section>
+
+  <p class="txt morse" aria-hidden="true"><span>-.-- . ... --..-- / .. .----. -- / .- -. / .- .-. --. / -. . .-. -.. -.-.--</span></p>
+
+  <div class="floating-car-wrap">
+    <div class="img floating-car"><img src="assets/images/floating-car.png" alt=""></div>
+  </div>
+
+  <div class="lake"><div class="lake__img"><img src="assets/images/lake.png" alt=""></div></div>
+
+  <div class="crop drift lake-cloud"><img src="assets/images/cloud.png" alt=""></div>
+
+  <!-- ===================== NAVBAR (1:283) ===================== -->
   <nav class="navbar">
-    <span class="navbar__star">✦</span>
-    <span class="navbar__logo">CAT✦MEIRELLES</span>
-    <a class="navbar__contact" href="mailto:catlls622@gmail.com">CONTACT ♡</a>
+    <span class="txt navbar__star" aria-hidden="true"><span>✦</span></span>
+    <span class="navbar__logo-wrap"><span class="txt navbar__logo"><span>CAT✦MEIRELLES</span></span></span>
+    <a class="navbar__contact" href="mailto:catlls622@gmail.com"><span class="txt navbar__contact-label"><span>CONTACT ♡</span></span></a>
+    <a class="txt navbar__games" href="#laplace"><span>GAMES </span></a>
   </nav>
 
-  <div class="deco-cloud-hero deco-cloud-hero--top-right"><img src="assets/images/cloud.png" alt=""></div>
+  <!-- ===================== MIT BADGES ===================== -->
+  <div class="trophy-wrap">
+    <div class="img trophy"><img src="assets/images/mit-trophy.png" alt=""></div>
+  </div>
+  <div class="trophy-text-wrap">
+    <div class="img trophy-text"><img src="assets/images/mit-trophy-text.png" alt=""></div>
+  </div>
+  <div class="mit-logo"><img src="assets/images/mit-logo.png" alt="Massachusetts Institute of Technology"></div>
+
+  <div class="img twinkle spark spark--trophy"><img src="assets/images/star-2.png" alt=""><img src="assets/images/star-2.png" alt=""></div>
+  <div class="img twinkle spark spark--laplace"><img src="assets/images/star-2.png" alt=""><img src="assets/images/star-2.png" alt=""></div>
 
 </div>
 </div>
