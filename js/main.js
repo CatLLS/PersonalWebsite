@@ -29,6 +29,25 @@
   window.addEventListener('resize', applyScale);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(applyScale);
 
+  /* ---------- in-page links ----------
+     Smooth-scroll to the target, leaving a little headroom above it.
+     getBoundingClientRect already reflects the canvas scale. */
+  const SCROLL_HEADROOM = 40;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const target = document.getElementById(link.getAttribute('href').slice(1));
+    if (!target) return;
+
+    e.preventDefault();
+    const scale = canvas.getBoundingClientRect().width / CANVAS_WIDTH;
+    const top = target.getBoundingClientRect().top + window.scrollY - SCROLL_HEADROOM * scale;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduceMotion ? 'auto' : 'smooth' });
+    history.replaceState(null, '', link.getAttribute('href'));
+  });
+
   /* ---------- custom cursor ---------- */
   const cursor = document.getElementById('cursor');
   const hasFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
